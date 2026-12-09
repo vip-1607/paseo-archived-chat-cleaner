@@ -1,0 +1,15 @@
+{
+  "id": "archived-chat-cleaner",
+  "name": "Archived Chat Cleaner",
+  "description": "Browse, preview, restore, and permanently delete archived chats in Paseo.",
+  "media": [],
+  "translations": {
+    "ko": {
+      "name": "보관된 채팅 정리",
+      "description": "보관(아카이브)된 채팅을 조회·미리보기·복원하거나 영구 삭제합니다."
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
